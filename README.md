@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐍 Python Discovery Piscine (Abdulla Al Ghurair Foundation)
+# Python Discovery Piscine (Abdulla Al Ghurair Foundation)
 
 ### ✦ My journey from zero to Python ✦
 
